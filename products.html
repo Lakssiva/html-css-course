@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Products</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+            text-align: center;
+            padding: 10px;
+        }
+        h2 {
+            color: #080808;
+            margin-bottom: 190px;
+        }
+        .product {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .product img {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+        .product img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h2>Products Available in Our Shop</h2>
+    <div class="product">
+        <img src="images/perfume.jpg" alt="Perfume Bottle">
+        <img src="images/makeup.jpg" alt="Makeup">
+        <img src="images/skincare.jpg" alt="Skincare">
+        <img src="images/stationary.jpg" alt="Stationary">
+        <img src="images/dress.jpg" alt="A Dress">
+    </div>
+</body>
+</html>

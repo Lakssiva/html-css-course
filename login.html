@@ -1,0 +1,77 @@
+<style>
+    form{
+        width: 50%;
+    }
+    input{
+        padding: 4px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        border: 1px solid black;
+    }
+    label{
+        padding: 12px;
+        display: inline-block;
+    }
+    button{
+        background-color: rgb(28, 28, 50);
+        color: white;
+        cursor: pointer;
+        width: 70px;
+        height: auto;
+        font-size: medium;
+        border-radius: 5px;
+    }
+    button:hover{
+        background-color: aqua;
+        color: black;
+        width: 80px;
+        font-weight: bold;
+    }
+    button:active{
+        background-color: blueviolet;
+    }
+</style>
+
+<h2><u>Fill the details given below</u></h2>
+<form action="#"method="get"name="form"target="_blank">
+    <label for="name">Enter your name:</label>
+    <input type="text"id="name" required><br>
+
+    <label for="mail">Enter your e-mail:</label>
+    <input type="email" id="mail" required><br>
+
+    <label for="password">Enter your password:</label>
+    <input type="password"id="password"><br>
+
+    <label for="phone-number">Enter your phone number:</label>
+    <input type="tel" id="phone-number"required pattern="[0-9]"><br>
+
+    <label for="number">Rank your tamil knowledge(out of 10):</label>
+    <input type="number"id="number" min="1"max="10"step="1"><br>
+
+    <label for="range">Your interest in tamil culture</label>
+    <input type="range"id="range"><br>
+
+    <label for="radio">Your native language:</label>
+    <input type="radio"name="radio">English
+    <input type="radio"name="radio">Spanish
+    <input type="radio"name="radio">French
+    <input type="radio"name="radio">Thai<br>
+    
+    <label for="dropdown">What do you prefer:</label>
+    <select>
+        <option value="Reading">Reading</option>
+        <option value="Reading">Writing</option>
+        <option value="Reading">Listening</option>
+    </select> <br>
+
+    <label>Did you find this website informative?Please choose one option below!</label><br>
+    <input type="checkbox">BEST
+    <input type="checkbox">OKAY
+    <input type="checkbox">NOT-BAD
+    <input type="checkbox">WORST <br>
+
+    <label>Share your thoughts to me!</label>
+    <textarea name="area"row="6"col="2">You can share anything u want me to know</textarea><br>
+    <button>Submit</button>
+</form>

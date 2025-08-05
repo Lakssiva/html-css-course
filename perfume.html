@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url('images/pink.jpg');
+        }
+        .login {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+        h3 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: black;
+            font-size: x-large;
+            font-style: italic;
+            font-weight: normal;
+        }
+        label {
+            display: block;
+            text-align: left;
+            margin: 10px 0 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            outline: none;
+        }
+        input:focus {
+            border-color: #d63384;
+        }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            background: #a61d66;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #8505f5;
+        }
+        .home-link {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #d63384;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .home-link:hover {
+            background: #8505f5;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h3>The login form</h3>
+        <div class="login">
+            <form>
+                <label for="name">Your name pretty?</label>
+                <input type="text"placeholder="diana"id="name"><br>
+                <label for="age">Girll your age?</label>
+                <input type="age"placeholder="18"id="age"><br>
+                <label for="email">Queen your email??</label>
+                <input type="email"placeholder="diana13@gmail.com"id="email"><br>
+                <label for="password">Beauty your password?</label>
+                <input type="password"placeholder="...."id="password"><br>
+                <button>Submit</button>
+            </form>
+        </div>
+        <a href="perfumehome.html"class="home-link">Go to Home</a>
+    </main>
+</body>
+</html>
